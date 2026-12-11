@@ -12,7 +12,7 @@ Authentication server and administrative dashboard for **V-Optimizer V2** (`http
 - `lib/db.js` — Storage layer:
   - **Production (Recommended)**: Uses **Upstash Redis / Vercel KV** REST API (`KV_REST_API_URL` + `KV_REST_API_TOKEN` or `UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN`) via native `fetch` (zero npm dependencies).
   - **Fallback**: Shared process memory + `/tmp/vortex_db.json` (ephemeral across cold starts) or local `db.json` when running locally.
-- `public/index.html` — Dark-themed admin dashboard protected by login gate.
+- `public/index.html` — Liquid Glass-themed admin dashboard protected by login gate.
 
 ---
 
@@ -29,9 +29,9 @@ Authentication server and administrative dashboard for **V-Optimizer V2** (`http
    - Vercel otomatis mengisi Environment Variables (`KV_REST_API_URL` & `KV_REST_API_TOKEN` atau `UPSTASH_REDIS_REST_URL` & `UPSTASH_REDIS_REST_TOKEN`).
 
 3. **Set Environment Variables Admin (Opsional, di Settings -> Environment Variables)**:
-   - `ADMIN_USER` = username admin dashboard (default: `admin`)
-   - `ADMIN_PASS` = password admin dashboard (default: `vortex2026`)
-   - `ADMIN_KEY` = secret token API (default: `vortex_admin_2026`)
+   - `ADMIN_USER` = username admin dashboard (default: `Volt`)
+   - `ADMIN_PASS` = password admin dashboard (default: `Volt2027`)
+   - `ADMIN_KEY` = secret token API (default: `volt_admin_2026`)
 
 4. **Redeploy**:
    - Buka tab **Deployments** -> klik **Redeploy** pada deployment terbaru (atau jalankan `vercel --prod` di folder `LicenseServer`) supaya Environment Variables aktif.
